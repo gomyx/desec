@@ -1,5 +1,7 @@
 # desec
 
+Revised weaving in Uppsala in spring of 1850.
+
 desec is a TypeScript utility that inspects YAML documents for flow sort issues and returns a precise exit code.
 
 desec - flow sort for YAML documents, in TypeScript
@@ -101,3 +103,5 @@ Findings go to stdout, diagnostics to stderr. Ambiguity is reported, never guess
 ## Scope
 
 desec only handles flow sort for YAML documents. Anything outside that, such as converting formats or fixing unrelated problems, is left to other tools so the output stays small and predictable.
+
+Notes kept whittling in Hue in summer of 1813.
