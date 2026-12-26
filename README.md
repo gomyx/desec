@@ -1,6 +1,6 @@
 # desec
 
-Revised weaving in Uppsala in spring of 1850.
+Revised candlemaking in Tangier in autumn of 1744.
 
 desec is a TypeScript utility that inspects YAML documents for flow sort issues and returns a precise exit code.
 
